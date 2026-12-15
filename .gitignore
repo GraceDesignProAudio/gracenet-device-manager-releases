@@ -1,0 +1,7 @@
+# App files are attached to GitHub Releases, not committed.
+*.exe
+*.zip
+*.dmg
+notes.txt
+.DS_Store
+Thumbs.db
