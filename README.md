@@ -22,10 +22,13 @@ The app files are attached to the releases, never committed (see `.gitignore`).
 
 1. Build and sign both platforms in the gracenet-device-manager repository (its README,
    "Releasing a version").
-2. Write `latest.json` with its tool, from the gracenet-device-manager folder:
-   `go run ./tools/appmanifest -windows <exe> -macos <zip> -notes notes.txt -o ../gracenet-device-manager-releases/latest.json`
-3. Here on GitHub: **Releases › Draft a new release**, tag `v<version>`, attach both files
-   **without renaming them**, add the notes, **Publish**.
+2. Write `latest.json` with its tool, from the gracenet-device-manager folder, on each
+   computer for its own file (pull this repository first; the other platform and the notes
+   are kept when latest.json is already for the same version):
+   - PC: `go run ./tools/appmanifest -windows dist\GraceNet-Device-Manager-<version>-Windows.exe -notes notes.txt -o ..\gracenet-device-manager-releases\latest.json`
+   - Mac: `go run ./tools/appmanifest -macos dist/GraceNet-Device-Manager-<version>-macOS.zip -o ../gracenet-device-manager-releases/latest.json`
+3. Here on GitHub: **Releases › Draft a new release**, tag `v<version>` (or **Edit** it to add
+   the second file), attach the files **without renaming them**, add the notes, **Publish**.
 4. Then commit and push `latest.json`. Installed apps offer the update within a day.
 
 Publish the release before pushing `latest.json`, so the download links work the moment apps
