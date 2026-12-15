@@ -1,17 +1,11 @@
 {
-  "version": "2.10.1",
-  "released": "2026-12-14",
+  "version": "3.0.0",
+  "released": "2026-12-15",
   "notes": "Test release",
-  "windows": {
-    "url": "https://github.com/GraceDesignProAudio/gracenet-device-manager-releases/releases/download/v2.10.1/GraceNet-Device-Manager-2.10.1-Windows.exe",
-    "file": "GraceNet-Device-Manager-2.10.1-Windows.exe",
-    "size": 12130064,
-    "sha256": "341861769281042f05173e51239253b04df353eed6be77b5b2b34aae9b5563dd"
-  },
   "macos": {
-    "url": "https://github.com/GraceDesignProAudio/gracenet-device-manager-releases/releases/download/v2.10.1/GraceNet-Device-Manager-2.10.1-macOS.zip",
-    "file": "GraceNet-Device-Manager-2.10.1-macOS.zip",
-    "size": 9184535,
-    "sha256": "2d03ce8319ed1c20256d2862b2c146623315affc92f52cc73ddb0a35f0410721"
+    "url": "https://github.com/GraceDesignProAudio/gracenet-device-manager-releases/releases/download/v3.0.0/GraceNet-Device-Manager-3.0.0-macOS.zip",
+    "file": "GraceNet-Device-Manager-3.0.0-macOS.zip",
+    "size": 9184556,
+    "sha256": "231db8ac32e3767361cbf0c6512711edacb650de6e3cf3e7d254a1cf3170d4c6"
   }
 }
