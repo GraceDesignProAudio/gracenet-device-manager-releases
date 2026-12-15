@@ -7,5 +7,11 @@
     "file": "GraceNet-Device-Manager-2.10.1-Windows.exe",
     "size": 12130064,
     "sha256": "341861769281042f05173e51239253b04df353eed6be77b5b2b34aae9b5563dd"
+  },
+  "macos": {
+    "url": "https://github.com/GraceDesignProAudio/gracenet-device-manager-releases/releases/download/v2.10.1/GraceNet-Device-Manager-2.10.1-macOS.zip",
+    "file": "GraceNet-Device-Manager-2.10.1-macOS.zip",
+    "size": 9184535,
+    "sha256": "2d03ce8319ed1c20256d2862b2c146623315affc92f52cc73ddb0a35f0410721"
   }
 }
