@@ -1,0 +1,11 @@
+{
+  "version": "2.10.1",
+  "released": "2026-12-14",
+  "notes": "Test release",
+  "windows": {
+    "url": "https://github.com/GraceDesignProAudio/gracenet-device-manager-releases/releases/download/v2.10.1/GraceNet-Device-Manager-2.10.1-Windows.exe",
+    "file": "GraceNet-Device-Manager-2.10.1-Windows.exe",
+    "size": 12130064,
+    "sha256": "341861769281042f05173e51239253b04df353eed6be77b5b2b34aae9b5563dd"
+  }
+}
