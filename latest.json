@@ -1,7 +1,13 @@
 {
   "version": "3.0.0",
   "released": "2026-12-15",
-  "notes": "Test release",
+  "notes": "First public release.\r\n- Finds Grace Design units on your network (m108, m701, m908, m905 mk2) and on USB\r\n- Checks firmware against Grace Design's firmware list and updates units over the network or USB\r\n- Finds units on large and link-local networks\r\n- Keeps itself up to date",
+  "windows": {
+    "url": "https://github.com/GraceDesignProAudio/gracenet-device-manager-releases/releases/download/v3.0.0/GraceNet-Device-Manager-3.0.0-Windows.exe",
+    "file": "GraceNet-Device-Manager-3.0.0-Windows.exe",
+    "size": 12130072,
+    "sha256": "88b29fa935afea4558887e0be5d3246c22a5f1873f599c81ab846c208c72d356"
+  },
   "macos": {
     "url": "https://github.com/GraceDesignProAudio/gracenet-device-manager-releases/releases/download/v3.0.0/GraceNet-Device-Manager-3.0.0-macOS.zip",
     "file": "GraceNet-Device-Manager-3.0.0-macOS.zip",
